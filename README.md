@@ -91,19 +91,61 @@ colors: {
 - Footer 信息: `app/components/Footer.tsx`
 - 联系方式: `app/contact/page.tsx`
 
-## 部署
+## 部署到 Vercel
 
-### Vercel (推荐)
+### 方式一：通过 GitHub 部署（推荐）
 
-1. 将代码推送到 GitHub
-2. 在 Vercel 导入项目
-3. 自动部署完成
+1. 将代码推送到 GitHub 仓库
+2. 访问 [vercel.com](https://vercel.com)，使用 GitHub 登录
+3. 点击 "Add New Project" → 选择你的仓库
+4. Vercel 会自动识别 Next.js 项目，直接点击 "Deploy"
+5. 等待部署完成，获得你的网站地址（如 `xxx.vercel.app`）
 
-### 其他平台
+### 方式二：通过 Vercel CLI 部署
+
+```bash
+# 安装 Vercel CLI
+npm i -g vercel
+
+# 登录 Vercel
+vercel login
+
+# 部署（首次会引导你创建项目）
+vercel
+
+# 部署到生产环境
+vercel --prod
+```
+
+### 方式三：直接拖拽部署
+
+1. 运行 `npm run build` 构建项目
+2. 访问 [vercel.com/new](https://vercel.com/new)
+3. 将整个项目文件夹拖拽到页面上
+4. 等待部署完成
+
+### 自定义域名
+
+部署完成后，在 Vercel 项目设置中：
+1. 进入 Settings → Domains
+2. 添加你的自定义域名
+3. 按照提示配置 DNS 记录
+
+## 其他部署平台
+
+### Netlify
 
 ```bash
 npm run build
-# 输出目录: .next/
+# 部署 .next/ 目录
+```
+
+### 自托管
+
+```bash
+npm run build
+npm run start
+# 默认运行在 http://localhost:3000
 ```
 
 ## 许可证

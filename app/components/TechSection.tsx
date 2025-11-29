@@ -33,7 +33,7 @@ const certifications = [
 
 export default function TechSection() {
   return (
-    <Section id="tech" pattern="dots">
+    <Section id="tech" withGrid>
       <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
         {/* Left content */}
         <div>

@@ -48,11 +48,10 @@ const industries = [
 
 export default function IndustrySection() {
   return (
-    <Section id="industries" pattern="grid">
+    <Section id="industries">
       <SectionHeader 
         title="覆盖多元行业场景" 
         subtitle="深耕行业需求，提供场景化解决方案"
-        gradient
       />
 
       <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 lg:gap-6">
