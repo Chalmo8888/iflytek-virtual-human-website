@@ -38,7 +38,7 @@ const capabilities = [
 
 export default function CapabilitySection() {
   return (
-    <Section id="capabilities" pattern="dots" className="bg-dark-800/30">
+    <Section id="capabilities"  className="bg-dark-800/30">
       <SectionHeader 
         title="核心产品能力" 
         subtitle="全栈 AI 技术驱动，提供端到端虚拟人解决方案"
